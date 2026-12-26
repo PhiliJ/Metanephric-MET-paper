@@ -1,4 +1,4 @@
-# Metanephric mesenchymal-to-epithelial transition
+# Integrated Multiomics Implicates SP1, SP3 and AP-1 in the Mesenchymal-to-Epithelial Transition during Nephrogenesis
 
 Analysis scripts for the mouse and human kidney study. The five directories follow the biological analyses. Each contains the relevant data processing, statistical comparisons and plots.
 
